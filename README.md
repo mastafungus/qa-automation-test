@@ -41,7 +41,7 @@ Résultat attendu : la suite se termine sur `1 test, 1 passed, 0 failed`.
 ### Cloner le dépôt
 
 ```bash
-git clone https://github.com/mastafungus/qa-automation-test.git
+git clone https://github.com/julien-becheny/qa-automation-test.git
 cd qa-automation-test
 ```
 
